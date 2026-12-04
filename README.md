@@ -2,9 +2,9 @@
 
 Personal page. Plain HTML + CSS, no build step.
 
-Edit `index.html`, open it in a browser, push.
+Edit `index.html`, push to `main` — Cloudflare deploys it.
 
-## Cloudflare Pages
+## Cloudflare (Workers Builds)
 
 - Build command: *(empty)*
-- Build output directory: `/`
+- Deploy command: `npx wrangler deploy`
